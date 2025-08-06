@@ -1,0 +1,31 @@
+.card1{
+    height:100%;
+    width:100%;
+    background-color:grey;
+    position:relative;
+ }
+.beach{
+    height:150px;
+    width:100%;
+    background-color:aqua;
+    background-repeat:no-repeat ;
+    background-image: cover;
+    font-size:50px;
+} 
+.btext{
+    height:150px;
+    width:100%;
+    text-align:center;
+     align-items: center;    /* vertical centering */
+  justify-content: center;
+    font-size:50px;
+}
+.photo{
+    height:500px;
+    width:100%;
+    background-color: rgb(224, 224, 168);
+     background-image: url('./beach.jpg');
+     background-repeat: no-repeat;
+  background-position:top left;
+    position:absolute;
+}

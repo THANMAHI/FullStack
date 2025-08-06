@@ -1,0 +1,32 @@
+<html>
+    <head>
+        <title>DOM</title>
+        <link rel="stylesheet" href="positions.css"/>
+
+    </head>
+    <body>
+        <div class="division">
+            <div class="block"></div>
+        </div>
+        <div class="btn">
+            <button onclick="fun1()">Top</button>
+            <button onclick="fun2()">Down</button>
+            <button onclick="fun3()">Left</button>
+            <button onclick="fun4()">Right</button>
+        </div>
+        <script>
+            function fun1(){
+                document.getElementsByClassName("block")[0].style = "top:-150px;"
+            }
+            function fun2(){
+                document.getElementsByClassName("block")[0].style = "top:150px;"
+            }
+            function fun3(){
+                document.getElementsByClassName("block")[0].style = "left:-150px;"
+            }
+            function fun4(){
+                document.getElementsByClassName("block")[0].style = "left:200px;"
+            }
+        </script>
+    </body>
+</html>

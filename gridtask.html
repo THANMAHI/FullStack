@@ -1,0 +1,44 @@
+<html >
+<head>
+  <title>Grid Layout</title>
+  <style>
+    .parent {
+      height: 800px;
+      width: 800px;
+      display: grid;
+      grid-template-columns: 1fr 2fr 1fr;
+      grid-template-rows: 1fr 2fr 3fr;
+      background-color:grey;
+      border: 3px solid black;
+    }
+
+    .child {
+      background-color:brown;
+      width: 100px;
+      height: 100px;
+      justify-self: center;
+      align-self: center;
+      border: 2px solid black;
+    }
+
+    .cell {
+      border: 2px solid black;
+    }
+
+  </style>
+</head>
+<body>
+  <div class="parent">
+  <div class="cell"><div class="child"></div></div>
+  <div class="cell"><div class="child"></div></div>
+  <div class="cell"><div class="child"></div></div>
+  <div class="cell"><div class="child"></div></div>
+  <div class="cell"><div class="child"></div></div>
+  <div class="cell"><div class="child"></div></div>
+  <div class="cell"><div class="child"></div></div>
+  <div class="cell"><div class="child"></div></div>
+  <div class="cell"><div class="child"></div></div>
+</div>
+
+</body>
+</html>

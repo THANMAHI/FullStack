@@ -1,0 +1,26 @@
+body{
+    height:100svh;
+    width:100%;
+    display:flex;
+    justify-content:center;
+    align-items: center;
+    text-align: justify;
+}
+.demo{
+    width:200px;
+    height:200px;
+    background-color: blue;
+}
+
+/* @media (max-width:750px){
+
+    .demo{
+        background-color: red;
+    }
+} */
+
+@media (min-width:500px) and (max-width:600px){
+    .demo{
+        background-color:red;
+    }
+}

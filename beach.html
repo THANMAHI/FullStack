@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Beach & Chill | Overview</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: #e8f5e9;
+      margin: 0;
+      padding: 0;
+      color: #81bfba;
+    }
+
+    header {
+      background: #4bb8a9;
+      color: white;
+      padding: 1.5rem;
+      text-align: center;
+    }
+
+    .main-image {
+      width: 100%;
+      height: 300px;
+      object-fit: cover;
+    }
+
+    .content {
+      padding: 2rem;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    h2 {
+      color: #2d979f;
+      margin-bottom: 1rem;
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    li {
+      background: white;
+      padding: 1rem;
+      border-radius: 10px;
+      margin-bottom: 1rem;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      position: relative;
+      transition: background 0.3s;
+    }
+
+    li:hover {
+      background-color: #03ffd5;
+    }
+
+    .hover-image {
+      display: none;
+      position: absolute;
+      top: 10%;
+      left: 600px;
+      width: 250px;
+      height: 150px;
+      object-fit: cover;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+      z-index: 10;
+    }
+
+    .has-image:hover .hover-image {
+      display: block;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Beach & Chill</h1>
+</header>
+
+<img src="https://source.unsplash.com/1200x300/?beach,relax" alt="Beach & Chill" class="main-image">
+
+<div class="content">
+  <h2>Overview</h2>
+  <p>Ready to unwind? Our Beach & Chill package is perfect for those seeking calm, beauty, and pure relaxation. Picture yourself lounging on soft sand with a tropical drink in hand, watching the sun dip below the horizon.</p>
+
+  <div class="highlights">
+    <h2>Top Destinations</h2>
+    <ul>
+      <li class="has-image">
+        <strong>Maldives:</strong> Iconic overwater bungalows, turquoise waters, and luxury resorts.
+        <img class="hover-image" src="./maldives.jpg" alt="Maldives">
+      </li>
+      <li class="has-image"><strong>Bali, Indonesia:</strong> Surfing, yoga retreats, and sunset beach clubs.
+        <img class="hover-image" src="./bali.jpg" alt="Maldives">
+    </li>
+      <li class="has-image"><strong>Goa, India:</strong> A blend of golden beaches, laid-back vibes, and vibrant night markets.
+        <img class="hover-image" src="./goa.jpg" alt="Maldives">
+    </li>
+    </ul>
+  </div>
+
+  <div class="activities">
+    <h2>Popular Activities</h2>
+    <ul>
+      <li>🌅 Sunset viewing from beach cliffs</li>
+      <li>🏄‍♂️ Surfing and paddleboarding</li>
+      <li>💆‍♀️ Beachside spa and massage sessions</li>
+      <li>🍤 Fresh seafood dining under the stars</li>
+      <li>🧘‍♂️ Morning beach yoga & meditation</li>
+    </ul>
+  </div>
+</div>
+
+</body>
+</html>

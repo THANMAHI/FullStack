@@ -1,0 +1,94 @@
+.pass{
+    height:500px;
+    width:1500px;
+    background-color: grey;
+    position:relative;
+}
+.body1{
+    height:500px;
+    width:1000px;
+    position:absolute;
+}
+.img{
+    height:500px;
+    width:1500px;
+    position:absolute;
+    background-image:cover;
+}
+.logo{
+    height:270px;
+    width:260px;
+    border:1px solid rgb(170, 26, 170);
+    position:absolute;
+    top:90px;
+    left:20%;
+    background-color: rgb(176, 117, 176);
+    z-index:4;
+}
+.ltext{
+    height:220px;
+    width:200px;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size:100px;
+    text-transform: uppercase;
+    position:absolute;
+    left:50px;
+    top:20px;
+    color:whitesmoke;
+    z-index:2;
+}
+.sphere1{
+    height:200px;
+    width:200px;
+    border-radius:50%;
+    position:absolute;
+    background-color:rgb(179, 136, 179);
+    z-index:-1;
+    top:-60px;
+    left:120px;
+}
+.sphere2{
+    height:100px;
+    width:100px;
+    border-radius:50%;
+    position:absolute;
+    background-color:rgb(179, 136, 179);
+    z-index:-1;
+    top:200px;
+    left:-30px;
+}
+.sphere3{
+    height:70px;
+    width:70px;
+    border-radius:50%;
+    position:absolute;
+    border:1px solid rgb(179, 136, 179);
+    z-index:-1;
+    top:20px;
+    left:-30px;
+}
+.rectangle{
+    height:10px;
+    width:70px;
+    border-top-color: white;
+    border-top-style:double;
+    border:1px solid white;
+    position:absolute;
+    top:120px;
+    left:-40px;
+}
+.body2{
+    width:1000px;
+    height:500px;
+    position:absolute;
+}
+.t_text{
+    font-size:20px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    text-transform: capitalize;
+    z-index:10;
+    position:absolute;
+    letter-spacing: 2px;
+    left:600px;
+    text-decoration:green ;
+}

@@ -1,0 +1,392 @@
+body{
+    background-color: rgb(224, 234, 234);
+    height:100svh;
+    width:100%;
+}
+header{
+    width:100%;
+    height:80px;
+    border:1px solid black;
+    display:flex;
+    justify-content:space-around;
+    background-color:white;
+}
+input{
+    width:400px;
+    height:40px;
+    border-radius:6px;
+    background-color: rgb(224, 234, 234);
+}
+.search{
+    width:400px;
+    position:relative;
+}
+.s_icon{
+    position:absolute;
+    left:10px;
+}
+.search,.login,.cart,.seller,.dots{
+    display:flex;
+    align-items: center;
+    cursor: pointer;
+}
+select,option{
+    border:1px solid white;
+    font-size:15px;
+}
+.mat{
+    font-size:20px;
+}
+.icon{
+    font-size: 20px;
+}
+
+.container{
+    width:100%;
+    height:600px;
+    border:1px solid black;
+    margin-top:20px;
+    display:flex;
+    flex-wrap:wrap;
+    /* justify-content:space-between; */
+    gap:10px;
+}
+.card1{
+    width:500px;
+    height:100%;
+    border:1px solid black;
+    display:flex;
+    flex-wrap:wrap;
+    flex-direction: column;
+    background-color:white;
+}
+.one{
+    height:10%;
+    margin-left:25px;
+    display: flex;
+    justify-content:space-evenly;
+    align-items:center;
+    gap:150px;
+}
+.one i{
+    width:25px;
+    height:25px;
+    background-color:blue;
+    color:white;
+    border-radius:50%;
+    display: flex;
+    justify-content:center;
+    align-items:center;
+    cursor:pointer;
+}
+.two{
+    width:100%;
+    height:90%;
+    display:flex;
+    justify-content:center;
+}
+.two-grid{
+    width:95%;
+    height:96%;
+    display: grid;
+    grid-template-rows: 1fr 1fr;
+    grid-template-columns:1fr 1fr;
+    padding:10px;
+    gap:10px;
+}
+.c1,.c2,.c3,.c4{
+    border:1px solid rgb(102, 99, 104);
+}
+.c1 img{
+    height:130px;
+    width:100px;
+    margin-left:60px;
+    cursor:pointer;
+}
+.c1:hover img{
+  width:160px;
+  height:150px;
+  margin-left:40px;
+}
+.c1_mat{
+    padding:20px;
+}
+.c1_mat p{
+    padding-left:0px;
+}
+.c1_mat p b{
+    color:green;
+    font-size:20px;
+}
+.c1_mat:hover p b{
+    color:rgb(15, 33, 169);
+    font-size:25px;
+}
+.c2 img{
+    height:130px;
+    width:100px;
+    margin-left:60px;
+    cursor:pointer;
+}
+.c2:hover img{
+  width:160px;
+  height:150px;
+  margin-left:40px;
+}
+.c2_mat{
+    padding:20px;
+}
+.c2_mat p{
+    padding-left:0px;
+}
+.c2_mat p b{
+    color:green;
+    font-size:20px;
+}
+.c2_mat:hover p b{
+    color:rgb(15, 33, 169);
+    font-size:25px;
+}
+.c3 img{
+    height:100px;
+    width:150px;
+    margin-left:40px;
+    margin-top:5px;
+    cursor:pointer;
+}
+.c3:hover img{
+  width:160px;
+  height:150px;
+  margin-left:40px;
+}
+.c3_mat{
+    padding:20px;
+}
+.c3_mat p{
+    padding-left:0px;
+}
+.c3_mat p b{
+    color:green;
+    font-size:20px;
+}
+.c3_mat:hover p b{
+    color:rgb(15, 33, 169);
+    font-size:25px;
+}
+.c4 img{
+    height:100px;
+    width:100px;
+    margin-left:60px;
+    cursor:pointer;
+}
+.c4:hover img{
+  width:160px;
+  height:150px;
+  margin-left:40px;
+}
+.c4_mat{
+    padding:20px;
+}
+.c4_mat p{
+    padding-left:0px;
+}
+.c4_mat p b{
+    color:green;
+    font-size:20px;
+}
+.c4_mat:hover p b{
+    color:rgb(15, 33, 169);
+    font-size:25px;
+}
+.card2{
+    width:500px;
+    height:100%;
+    border:1px solid black;
+    display: flex; 
+    flex-wrap:wrap;
+    flex-direction: column;
+    background-color:white;
+}
+.one_2{
+    height:10%;
+    margin-left:25px;
+    display: flex;
+    justify-content:space-evenly;
+    align-items:center;
+    gap:250px;
+}
+.one_2 i{
+    width:25px;
+    height:25px;
+    background-color:blue;
+    color:white;
+    border-radius:50%;
+    display: flex;
+    justify-content:center;
+    align-items:center;
+    cursor: pointer;
+}
+.two_2{
+    width:100%;
+    height:90%;
+    display:flex;
+    justify-content:center;
+}
+.two-grid-2{
+    width:95%;
+    height:96%;
+    display: grid;
+    grid-template-rows: 1fr 1fr;
+    grid-template-columns:1fr 1fr;
+    padding:10px;
+    gap:10px;
+}
+.c5,.c6,.c7,.c8{
+    border:1px solid rgb(102, 99, 104);
+}
+.c5 img{
+    height:130px;
+    width:100px;
+    margin-left:60px;
+    cursor:pointer;
+}
+.c5:hover img{
+  width:160px;
+  height:150px;
+  margin-left:40px;
+}
+.c5_mat{
+    padding:20px;
+}
+.c5_mat p{
+    padding-left:0px;
+}
+.c5_mat p b{
+    color:green;
+    font-size:20px;
+}
+.c5_mat:hover p b{
+    color:rgb(15, 33, 169);
+    font-size:25px;
+}
+.c6 img{
+    height:130px;
+    width:100px;
+    margin-left:60px;
+    cursor:pointer;
+}
+.c6:hover img{
+  width:160px;
+  height:150px;
+  margin-left:40px;
+}
+.c6_mat{
+    padding:20px;
+}
+.c6_mat p{
+    padding-left:0px;
+}
+.c6_mat p b{
+    color:green;
+    font-size:20px;
+}
+.c6_mat:hover p b{
+    color:rgb(15, 33, 169);
+    font-size:25px;
+}
+.c7 img{
+    height:100px;
+    width:120px;
+    margin-left:40px;
+    margin-top:10px;
+    cursor:pointer;
+}
+.c7:hover img{
+  width:160px;
+  height:150px;
+  margin-left:40px;
+}
+.c7_mat{
+    padding:20px;
+}
+.c7_mat p{
+    padding-left:0px;
+}
+.c7_mat p b{
+    color:green;
+    font-size:20px;
+}
+.c7_mat:hover p b{
+    color:rgb(15, 33, 169);
+    font-size:25px;
+}
+.c8 img{
+    height:100px;
+    width:120px;
+    margin-left:60px;
+    margin-top:10px;
+    cursor:pointer;
+}
+.c8:hover img{
+  width:160px;
+  height:150px;
+  margin-left:40px;
+}
+.c8_mat{
+    padding:20px;
+}
+.c8_mat p{
+    padding-left:0px;
+}
+.c8_mat p b{
+    color:green;
+    font-size:20px;
+}
+.c8_mat:hover p b{
+    color:rgb(15, 33, 169);
+    font-size:25px;
+}
+.card3{
+    width:490px;
+    height:99%;
+    border:1px solid black;
+    background-color:#f5e9dc;
+    display:flex;
+    flex-wrap:wrap;
+    flex-direction:row;
+}
+.mat_3{
+    height:50%;
+    width:40%;
+    margin-top:100px;
+    margin-left:30px;
+}
+.mat_3 h1{
+    color:rgb(66, 113, 92);
+    font-size:30px;
+}
+.mat_3 p{
+    font-size:15px;
+}
+button{
+    margin-left:20px;
+    margin-top:10px;
+    height:30px;
+    width:120px;
+    border-radius:10px;
+    background-color:rgb(46, 75, 49);
+    color:white;
+    cursor:pointer;
+}
+button:hover{
+    height:50px;
+    width:150px;
+    box-shadow:20px 10px 10px 0px black;
+}
+.img_3{
+    width:50%;
+    height:70%;
+    margin-top:131px;
+    mix-blend-mode: multiply;
+    margin-left:-80px;
+}

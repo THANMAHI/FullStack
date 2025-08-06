@@ -1,0 +1,11 @@
+/* .Parent h1{
+    color:red;
+} */
+
+/* .Parent > h1{
+    color:red;
+} */
+
+div +p{
+    color:red;
+}

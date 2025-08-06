@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Pick Your Vibe</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: #e6f4ea;
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      background: #2e7d32;
+      color: white;
+      padding: 2rem;
+      text-align: center;
+    }
+
+    .vibe-section {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      padding: 2rem;
+    }
+
+    .vibe-card {
+      background: white;
+      width: 280px;
+      margin: 1rem;
+      border-radius: 15px;
+      box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+      transition: transform 0.3s ease;
+      text-align: center;
+      overflow: hidden;
+    }
+
+    .vibe-card:hover {
+      transform: scale(1.05);
+    }
+
+    .vibe-image {
+      width: 100%;
+      height: 160px;
+      object-fit: cover;
+    }
+
+    .vibe-content {
+      padding: 1rem;
+    }
+
+    .vibe-icon {
+      font-size: 2rem;
+      margin: 0.5rem 0;
+    }
+
+    .vibe-title {
+      font-size: 1.3rem;
+      font-weight: bold;
+      margin: 0.5rem 0;
+      color: #2e7d32;
+    }
+
+    .vibe-desc {
+      font-size: 0.95rem;
+      color: #444;
+      margin-bottom: 1rem;
+    }
+
+    button {
+      background: #4caf50;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      margin-bottom: 1rem;
+      border-radius: 25px;
+      cursor: pointer;
+      font-size: 14px;
+      transition: background 0.3s ease;
+    }
+
+    button:hover {
+      background: #388e3c;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Pick Your Vibe</h1>
+  <p>What kind of getaway are you craving?</p>
+</header>
+
+<section class="vibe-section">
+  <div class="vibe-card">
+    <img src="https://source.unsplash.com/300x160/?beach" alt="Beach" class="vibe-image">
+    <div class="vibe-content">
+      <div class="vibe-icon">🏖</div>
+      <div class="vibe-title">Beach & Chill</div>
+      <p class="vibe-desc">Relax on sun-drenched beaches, sip cool drinks, and enjoy peaceful waves. Top picks: Bali, Maldives, Goa.</p>
+      <button>Select</button>
+    </div>
+  </div>
+
+  <div class="vibe-card">
+    <img src="https://source.unsplash.com/300x160/?adventure" alt="Adventure" class="vibe-image">
+    <div class="vibe-content">
+      <div class="vibe-icon">🧗</div>
+      <div class="vibe-title">Adventure & Thrill</div>
+      <p class="vibe-desc">Explore mountains, rivers, and skies! Great for thrill seekers. Try Rishikesh, New Zealand, or Peru.</p>
+      <button>Select</button>
+    </div>
+  </div>
+
+  <div class="vibe-card">
+    <img src="https://source.unsplash.com/300x160/?culture" alt="Culture" class="vibe-image">
+    <div class="vibe-content">
+      <div class="vibe-icon">🕌</div>
+      <div class="vibe-title">Culture & Heritage</div>
+      <p class="vibe-desc">Step into rich history, traditions, and architecture. Visit Kyoto, Jaipur, or Rome.</p>
+      <button>Select</button>
+    </div>
+  </div>
+
+  <div class="vibe-card">
+    <img src="https://source.unsplash.com/300x160/?romantic" alt="Romantic" class="vibe-image">
+    <div class="vibe-content">
+      <div class="vibe-icon">❤</div>
+      <div class="vibe-title">Romantic Getaway</div>
+      <p class="vibe-desc">Enjoy candlelit dinners and dreamy views with your loved one. Explore Paris, Santorini, or Udaipur.</p>
+      <button>Select</button>
+    </div>
+  </div>
+
+  <div class="vibe-card">
+    <img src="https://source.unsplash.com/300x160/?nature" alt="Nature" class="vibe-image">
+    <div class="vibe-content">
+      <div class="vibe-icon">🍃</div>
+      <div class="vibe-title">Nature & Wildlife</div>
+      <p class="vibe-desc">Wander through jungles and spot exotic animals. Experience Kenya, Amazon Rainforest, or Kerala.</p>
+      <button>Select</button>
+    </div>
+  </div>
+
+  <div class="vibe-card">
+    <img src="https://source.unsplash.com/300x160/?party" alt="Party" class="vibe-image">
+    <div class="vibe-content">
+      <div class="vibe-icon">🎉</div>
+      <div class="vibe-title">Party & Nightlife</div>
+      <p class="vibe-desc">Live it up in the hottest party spots around the world. Ibiza, Las Vegas, or Bangkok await!</p>
+      <button>Select</button>
+    </div>
+  </div>
+
+  <div class="vibe-card">
+    <img src="https://source.unsplash.com/300x160/?family,vacation" alt="Family" class="vibe-image">
+    <div class="vibe-content">
+      <div class="vibe-icon">👨‍👩‍👧</div>
+      <div class="vibe-title">Family Fun</div>
+      <p class="vibe-desc">Plan joyful moments for all ages. Theme parks, beach resorts, and safaris. Try Orlando, Dubai, or Singapore.</p>
+      <button>Select</button>
+    </div>
+  </div>
+</section>
+
+</body>
+</html>

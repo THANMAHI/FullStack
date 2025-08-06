@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Centered Table</title>
+    <style>
+        body, html {
+            height: 100%;
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100%;
+        }
+
+        td {
+            width: 100px;
+            height: 80px;
+            border: 1px solid black;
+            text-align: center;
+        }
+
+        table {
+            margin-top: 20px;
+        }
+
+        .controls {
+            margin-top: 15px;
+        }
+
+        .controls button {
+            margin: 5px;
+        }
+
+        button{
+            height:50px;
+            width:100px;
+            border-radius:10px;
+            background-color:rgb(114, 132, 140);
+        }
+        button:hover{
+            width:80px;
+            height:50px;
+            box-shadow: 5px 10px 15px 2px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <input type="number" placeholder="Enter Rows" required />
+        <input type="number" placeholder="Enter Columns" required />
+        <button onclick="createTable()">Get Table</button>
+
+        <div id="tableContainer"></div>
+        <div class="controls" id="buttonsContainer"></div>
+    </div>
+
+    <script>
+        let row_index = 0;
+        let col_index = 0;
+        let table;
+
+        function createTable() {
+            const rows = parseInt(document.getElementsByTagName('input')[0].value);
+            const columns = parseInt(document.getElementsByTagName('input')[1].value);
+
+            const tableContainer = document.getElementById('tableContainer');
+            const buttonsContainer = document.getElementById('buttonsContainer');
+
+            // Remove old table/buttons
+            tableContainer.innerHTML = '';
+            buttonsContainer.innerHTML = '';
+
+            table = document.createElement('table');
+            table.setAttribute('border', 2);
+            table.setAttribute('cellspacing', 0);
+            table.setAttribute('cellpadding', 10);
+
+            for (let i = 0; i < rows; i++) {
+                const tr = document.createElement('tr');
+                for (let j = 0; j < columns; j++) {
+                    const td = document.createElement('td');
+                    td.innerText= j + 1;
+                    tr.appendChild(td);
+                }
+                table.appendChild(tr);
+            }
+
+            tableContainer.appendChild(table);
+
+            // Reset position
+            row_index = 0;
+            col_index = 0;
+            updateImage();
+
+            function updateImage() {
+                for (let i = 0; i < table.rows.length; i++) {
+                    for (let j = 0; j < table.rows[i].cells.length; j++) {
+                        table.rows[i].cells[j].innerHTML = '';
+                    }
+                }
+                table.rows[row_index].cells[col_index].innerHTML = '<img src="./dora.png" width="50" height="50" />';
+                
+                // ✅ Check if reached bottom-right
+                if (
+                    row_index === table.rows.length - 1 &&
+                    col_index === table.rows[0].cells.length - 1
+                ) {
+                    alert("You have reached the destination, thank you");
+                }
+            }
+
+
+
+            function gtop() {
+                if (row_index > 0) {
+                    row_index--;
+                    updateImage();
+                } else {
+                    alert("Can't move up");
+                }
+            }
+
+            function gdown() {
+                if (row_index < rows - 1) {
+                    row_index++;
+                    updateImage();
+                } else {
+                    alert("Can't move down");
+                }
+            }
+
+            function gleft() {
+                if (col_index > 0) {
+                    col_index--;
+                    updateImage();
+                } else {
+                    alert("Can't move left");
+                }
+            }
+
+            function gright() {
+                if (col_index < columns - 1) {
+                    col_index++;
+                    updateImage();
+                } else {
+                    alert("Can't move right");
+                }
+            }
+
+            const btop = document.createElement('button');
+            btop.innerText = "Top";
+            btop.onclick = gtop;
+
+            const bbottom = document.createElement('button');
+            bbottom.innerText = "Down";
+            bbottom.onclick = gdown;
+
+            const bleft = document.createElement('button');
+            bleft.innerText = "Left";
+            bleft.onclick = gleft;
+
+            const bright = document.createElement('button');
+            bright.innerText = "Right";
+            bright.onclick = gright;
+
+            buttonsContainer.appendChild(btop);
+            buttonsContainer.appendChild(bbottom);
+            buttonsContainer.appendChild(bleft);
+            buttonsContainer.appendChild(bright);
+        }
+    </script>
+</body>
+</html>

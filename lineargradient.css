@@ -1,0 +1,26 @@
+.first{
+    width:350px;
+    height:350px;
+    background-image: linear-gradient(to top right,red,pink);
+    position:relative;
+    margin:10px;
+}
+.one{
+    width:350px;
+    height:350px;
+    border:4px solid black;
+    box-shadow:30px 30px black;
+    position:absolute;
+    left:380px;
+}
+.second{
+    width:350px;
+    height:350px;
+    background-image: repeating-radial-gradient(red 5%,black 10%,green 20%);
+}
+.third{
+    width:350px;
+    height:350px;
+    background-image: conic-gradient(at 50% 50%,red,green,black,yellow) ;
+    border-radius:50%;
+}

@@ -1,0 +1,16 @@
+body{
+    display:flex;
+    justify-content: center;
+    align-items:center;
+}
+.demo{
+    display:none;
+    height:200px;
+    width:200px;
+    background-color:red;
+}
+@media (max-width:500px){
+    .demo{
+        display: block;
+    }
+}

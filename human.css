@@ -1,0 +1,594 @@
+.whole{
+    height:1000px;
+    width:1000px;
+    position:relative;
+}
+.headpart{
+    height:270px;
+    width:1000px;
+    position:relative;
+}
+.hair {
+  width: 140px;
+  height: 100px;
+  background-color: black;
+  border-top-left-radius: 40px;
+  border-top-right-radius: 40px;
+  border-bottom-left-radius: 0;
+  border-bottom-right-radius: 0;
+  position: absolute;
+  top: 80px; 
+  left: 395px;
+  z-index: 1;  
+  box-shadow:2px 2px 40px black;
+}
+.head {
+  height: 150px;
+  width: 150px;
+  border-radius: 50%;
+  background-color: bisque;
+  position: absolute;
+  top: 130px;
+  left: 390px;
+  z-index:1;
+}
+
+
+.eye1{
+    height:40px;
+    width:40px;
+    border-radius:50%;
+    border:1px solid white;
+    background-color:white;
+    position:absolute;
+    top:40px;
+    left:20px;
+}
+
+.eye2{
+    height:40px;
+    width:40px;
+    border-radius:50%;
+    border:1px solid white;
+    background-color:white;
+    position:absolute;
+    top:40px;
+    left:80px;
+}
+.elid1{
+    height:20px;
+    width:20px;
+    border-radius:50%;
+    background-color: black;
+    border:1px solid black;
+    position:absolute;
+    top:19px;
+    left:10px;
+}
+.elid2{
+    height:20px;
+    width:20px;
+    border-radius:50%;
+    background-color: black;
+    border:1px solid black;
+    position:absolute;
+    top:19px;
+    left:10px;
+}
+.nose{
+    height:14px;
+    width:3px;
+    border:2px groove brown;
+    background-color:brown;
+    position:absolute;
+    top:90px;
+    left:70px;
+}
+.mouth{
+    height:10px;
+    width:50px;
+    border:1px solid brown;
+    border-bottom-left-radius:50%;
+    border-bottom-right-radius:50%;
+    background-color: white;
+    position:absolute;
+    top:115px;
+    left:47px;
+}
+.ear1{
+    height:50px;
+    width:15px;
+    border:1px solid black;
+    background-color: black;
+    position:absolute;
+    top:50px;
+    left:-15px;
+    box-shadow:2px 2px 8px black;
+}
+.subear1{
+    height:40px;
+    width:10px;
+    border:1px solid black;
+    background-color: beige;
+    position:absolute;
+    top:4px;
+    left:4px;
+}
+.ear2{
+    height:50px;
+    width:15px;
+    border:1px solid black;
+    background-color: black;
+    position:absolute;
+    top:50px;
+    left:150px;
+    box-shadow:2px 2px 8px black;
+}
+.subear2{
+    height:40px;
+    width:10px;
+    border:1px solid black;
+    background-color: beige;
+    position:absolute;
+    top:4px;
+    left:-3px;
+}
+.neck{
+    height:42px;
+    width:100%;
+}
+.neckpart{
+    height:40px;
+    width:50px;
+    background-color:bisque;
+    border:1px solid bisque;
+    position:absolute;
+    left:440px;
+}
+.shoulder1{
+    height:163px;
+    width:100%;
+    position:relative;
+}
+.hand1{
+    width:150px;
+    height:20px;
+    border:1px solid white;
+    background-color: bisque;
+    position:absolute;
+    top:0px;
+    left:260px;
+}
+.wrist1{
+    width:30px;
+    height:30px;
+    border:1px solid beige;
+    background-color: beige;
+    position:absolute;
+    top:-8px;
+    left:-30px;
+}
+.finger1{
+    height:20px;
+    width:6px;
+    border:1px solid black;
+    background-color: brown;
+    position: absolute;
+    left:-23px;
+    top:-30px;
+    box-shadow:2px 2px 9px black;
+}
+.finger2{
+    width:20px;
+    height:6px;
+    border:1px solid black;
+    background-color: brown;
+    position: absolute;
+    left:-50px;
+    top:-8px;
+    box-shadow:2px 2px 9px black;
+}
+.finger3{
+    width:20px;
+    height:6px;
+    border:1px solid black;
+    background-color: brown;
+    position: absolute;
+    left:-50px;
+    top:-0px;
+    box-shadow:2px 2px 9px black;
+}
+.finger4{
+    width:20px;
+    height:6px;
+    border:1px solid black;
+    background-color: brown;
+    position: absolute;
+    left:-50px;
+    top:9px;
+    box-shadow:2px 2px 9px black;
+}
+.finger5{
+    width:20px;
+    height:6px;
+    border:1px solid black;
+    background-color: brown;
+    position: absolute;
+    left:-50px;
+    top:16px;
+    box-shadow:2px 2px 9px black;
+}
+
+.hand2{
+    width:150px;
+    height:20px;
+    border:1px solid white;
+    background-color: bisque;
+    position:absolute;
+    top:0px;
+    left:520px;
+    box-shadow:2px 2px 9px black;
+}
+.wrist2{
+    width:30px;
+    height:30px;
+    border:1px solid beige;
+    background-color: beige;
+    position:absolute;
+    top:-8px;
+    left:140px;
+}
+.finger6{
+    height:20px;
+    width:6px;
+    border:1px solid black;
+    background-color: brown;
+    position: absolute;
+    left:160px;
+    top:-27px;
+    box-shadow:2px 2px 9px black;
+}
+.finger7{
+    width:20px;
+    height:6px;
+    border:1px solid black;
+    background-color: brown;
+    position: absolute;
+    left:170px;
+    top:-4px;
+    box-shadow:2px 2px 9px black;
+}
+.finger8{
+    width:20px;
+    height:6px;
+    border:1px solid black;
+    background-color: brown;
+    position: absolute;
+     left:170px;
+    top:4px;
+    box-shadow:2px 2px 9px black;
+}
+.finger9{
+    width:20px;
+    height:6px;
+    border:1px solid black;
+    background-color: brown;
+    position: absolute;
+     left:170px;
+    top:13px;
+    box-shadow:2px 2px 9px black;
+}
+.finger10{
+    width:20px;
+    height:6px;
+    border:1px solid black;
+    background-color: brown;
+    position: absolute;
+     left:170px;
+    top:20px;
+    box-shadow:2px 2px 9px black;
+}
+
+.bodyrec1{
+    height:160px;
+    width:140px;
+    border:1px solid black;
+    background-color:rgb(72, 64, 64);
+    position:absolute;
+    left:400px;
+    box-shadow:20px 20px 40px rgb(72,64,64);
+}
+.pocket{
+    height:40px;
+    width:30px;
+    border:1px solid white;
+    position:absolute;
+    top:30px;
+    left:100px;
+}
+.subpocket{
+    height:0px;
+    width:28px;
+    border:1px solid white;
+    position:absolute;
+    top:10px;
+}
+.line{
+    height:160px;
+    width:0px;
+    border:1px solid white;
+    position:absolute;
+    left:45%;
+}
+.button1{
+    height:8px;
+    width:8px;
+    border-radius:50%;
+    border:1px solid white;
+    position:absolute;
+    left:53%;
+    background-color:white;
+}
+.button2{
+    height:8px;
+    width:8px;
+    border-radius:50%;
+    border:1px solid white;
+    position:absolute;
+    top:30px;
+    left:53%;
+    background-color:white;
+}
+.button3{
+    height:8px;
+    width:8px;
+    border-radius:50%;
+    border:1px solid white;
+    position:absolute;
+    top:60px;
+    left:53%;
+    background-color:white;
+}
+.button4{
+    height:8px;
+    width:8px;
+    border-radius:50%;
+    border:1px solid white;
+    position:absolute;
+    top:90px;
+    left:53%;
+    background-color:white;
+}
+.button5{
+    height:8px;
+    width:8px;
+    border-radius:50%;
+    border:1px solid white;
+    position:absolute;
+    top:120px;
+    left:53%;
+    background-color:white;
+}
+.button6{
+    height:8px;
+    width:8px;
+    border-radius:50%;
+    border:1px solid white;
+    position:absolute;
+    top:148px;
+    left:53%;
+    background-color:white;
+}
+.shoulder2{
+    height:25px;
+    width:100%;
+    position:relative;
+}
+.bodyrec2{
+    height:20px;
+    width:140px;
+    border:1px solid burlywood;
+    background-color:burlywood;
+    position:absolute;
+    left:400px;  
+}
+.line0{
+    height:20px;
+    width:0px;
+    border:1px solid white;
+    position:absolute;
+    left:5%;
+}
+.line1{
+    height:20px;
+    width:0px;
+    border:1px solid white;
+    position:absolute;
+    left:15%;
+}
+.line2{
+    height:20px;
+    width:0px;
+    border:1px solid white;
+    position:absolute;
+    left:25%;
+}
+.line3{
+    height:20px;
+    width:0px;
+    border:1px solid white;
+    position:absolute;
+    left:35%;
+}
+.line4{
+    height:20px;
+    width:0px;
+    border:1px solid white;
+    position:absolute;
+    left:45%;
+}
+.line5{
+    height:20px;
+    width:0px;
+    border:1px solid white;
+    position:absolute;
+    left:55%;
+}
+.line6{
+    height:20px;
+    width:0px;
+    border:1px solid white;
+    position:absolute;
+    left:65%;
+}
+.line7{
+    height:20px;
+    width:0px;
+    border:1px solid white;
+    position:absolute;
+    left:75%;
+}
+.line8{
+    height:20px;
+    width:0px;
+    border:1px solid white;
+    position:absolute;
+    left:85%;
+}
+.line9{
+    height:20px;
+    width:0px;
+    border:1px solid white;
+    position:absolute;
+    left:95%;
+}
+.line7{
+    height:20px;
+    width:0px;
+    border:1px solid white;
+    position:absolute;
+    left:75%;
+}
+.shoulder3{
+    height:82px;
+    width:100%;
+}
+.bodyrec3{
+    height:80px;
+    width:140px;
+    border:1px solid black;
+    background-color: black;
+    position:absolute;
+    left:400px;
+}
+.short_line{
+    height:80px;
+    width:0px;
+    border:1px solid white;
+    position:absolute;
+    left:45%;
+}
+.legs{
+    height:122px;
+    width: 100%;
+}
+.leg1{
+    height:120px;
+    width:30px;
+    background-color: bisque;
+    border:1px solid bisque;
+    position:absolute;
+    left:420px;
+}
+.leg2{
+    height:120px;
+    width:30px;
+    background-color: bisque;
+    border:1px solid bisque;
+    position:absolute;
+    left:495px;
+}
+.socks{
+    height:32px;
+    width:100%;
+    position:relative;
+}
+.sock1{
+    height:70px;
+    width:30px;
+    border:1px solid beige;
+    background-color: rgb(113, 66, 9);
+    border-top-left-radius:20%;
+    border-top-right-radius:20%;
+    position:absolute;
+    top:-50px;
+    left:420px;
+}
+.sline1{
+    height:0px;
+    width:30px;
+    border:1px solid black;
+    position:absolute;
+    top:5px;
+}
+.sline2{
+    height:0px;
+    width:30px;
+    border:1px solid black;
+    position:absolute;
+    top:15px;
+}
+.sock2{
+    height:70px;
+    width:30px;
+    border:1px solid beige;
+    background-color: rgb(113, 66, 9);
+    border-top-left-radius:20%;
+    border-top-right-radius:20%;
+    position:absolute;
+    top:-50px;
+    left:495px;
+}
+.sline3{
+    height:0px;
+    width:30px;
+    border:1px solid black;
+    position:absolute;
+    top:5px;
+}
+.sline4{
+    height:0px;
+    width:30px;
+    border:1px solid black;
+    position:absolute;
+    top:15px;
+}
+.boots{
+    height:50px;
+    width:100%;
+    position:relative;
+}
+.boot1{
+    height:60px;
+    width:50px;
+    border:2px double black;
+    background-color: brown;
+    border-top-left-radius:25%;
+    border-top-right-radius:25%;
+    position:absolute;
+    top:-15px;
+    left:413px;
+    box-shadow:2px 2px 30px brown;
+}
+.boot2{
+    height:60px;
+    width:50px;
+    border:2px double black;
+    background-color: brown;
+    border-top-left-radius:25%;
+    border-top-right-radius:25%;
+    position:absolute;
+    top:-15px;
+    left:485px;
+    box-shadow:2px 2px 30px brown;
+}

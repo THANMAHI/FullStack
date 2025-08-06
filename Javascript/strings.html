@@ -1,0 +1,43 @@
+<html>
+    <head>
+        <title>Java Script</title>
+    </head>
+    <script>
+        var s = "Thubu"
+        console.log(s.length)
+        console.log(s.toLowerCase())
+        console.log(s.toUpperCase())
+        console.log(s.indexOf('h'))
+        console.log(s.lastIndexOf('u'))
+        console.log(s.replace('u','a'))
+        console.log(s.replaceAll('u','a'))
+
+        var b = "T,H,U,B"
+        console.log(b.split(','))
+
+        console.log(s.trim())
+
+        var d = {}
+        d[100]=2
+        d[101]=1
+        console.log(d)
+
+        console.log(Object.keys(d))
+        console.log(Object.values(d))
+        console.log(Object.entries(d))
+
+        Object.entries(d).map(ele=>{
+            console.log(ele[0],ele[1]);
+        })
+
+        //Dates
+        var d = new Date();
+
+        console.log(d.getFullYear())
+        console.log(d.getMonth()+1)
+        console.log(d.getDate())
+        console.log(d.getDay())
+        console.log(d.getMinutes())
+        console.log(d.getSeconds())
+    </script>
+</html>

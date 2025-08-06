@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pick Your Vibe | Dream Vacation Planner</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="index.CSS"/>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Tapestry&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Montserrat', sans-serif;
+    }
+
+    body {
+      background: linear-gradient(to right, #a8d5ba, #c7e5c0);
+      color: #333;
+      padding: 32px;
+    }
+
+    h1 {
+      text-align: center;
+      font-size: 48px;
+      margin-bottom: 32px;
+      color: #1a3d1a;
+      text-shadow: 1px 1px 3px rgba(0,0,0,0.2);
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 32px;
+      padding: 16px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 20px;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+      overflow: hidden;
+      transition: transform 0.3s, box-shadow 0.3s;
+      color: #333;
+    }
+
+    .card:hover {
+      transform: scale(1.03);
+      box-shadow: 0 12px 24px rgba(0, 0, 0, 0.2);
+    }
+
+    .card-header {
+      padding: 0;
+      height: 40px;
+      background: #a4d4ae; /* default fallback */
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+    }
+
+    .title {
+      font-size: 24px;
+      font-weight: bold;
+      color: white;
+      position: relative;
+    }
+
+    .card-image {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+      display: block;           /* ✅ Prevent extra spacing below images */
+      margin-bottom: 10px;      /* ✅ Pulls the header up, removes gap */
+    }
+
+
+
+    .card-content {
+      padding: 24px;
+      font-size: 16px;
+      line-height: 1.8;
+      color: #444;
+    }
+
+    .learn-more {
+      display: block;
+      margin-top: 16px;
+      color: #2e7d32;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .learn-more:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <h1>Pick Your Vibe</h1>
+  <div class="grid">
+    <div class="card">
+      <img class="card-image" src="./beach.jpg" alt="Beach">
+      <div class="card-header" style="background:#a4d4ae">
+        <div class="title">Beach&Chill</div>
+      </div>
+      <div class="card-content">
+        Relax under the sun, sip cocktails by the shore, and enjoy serene coastal views at the world's most beautiful beaches. Take long walks on powdery sands, try a calm paddleboard ride, or simply nap in a hammock under swaying palm trees. Perfect for unwinding and soaking in the tranquil rhythm of the sea.
+        <a href="#" class="learn-more">Learn More</a>
+      </div>
+    </div>
+    <div class="card">
+      <img class="card-image" src="./adventure.jpg" alt="Adventure">
+      <div class="card-header" style="background:#92c9a9">
+        <div class="title">Adventure&Thrill</div>
+      </div>
+      <div class="card-content">
+        Dive into action with heart-racing treks, bungee jumps, and cliff diving in the world’s most thrilling terrains. From rugged mountain climbs to wild river rafting and desert dune bashing, fuel your adrenaline and write unforgettable stories. It's not just travel—it's a test of spirit.
+        <a href="#" class="learn-more">Learn More</a>
+      </div>
+    </div>
+    <div class="card">
+      <img class="card-image" src="./culture.jpg" alt="Culture">
+      <div class="card-header" style="background:#88bc8b">
+        <div class="title">Culture&Heritage</div>
+      </div>
+      <div class="card-content">
+        Explore ancient landmarks, local traditions, and timeless stories from fascinating cultures around the globe. Walk through grand temples, bustling bazaars, and centuries-old cities as you experience the soul of civilizations past and present. History lives in every detail you encounter.
+        <a href="#" class="learn-more">Learn More</a>
+      </div>
+    </div>
+    <div class="card">
+      <img class="card-image" src="./ro.jpg" alt="Romantic">
+      <div class="card-header" style="background:#7aad7a">
+        <div class="title">Romantic Getaway</div>
+      </div>
+      <div class="card-content">
+        Reconnect with your loved one in dreamy destinations filled with charm, candlelit dinners, and breathtaking sunsets. Whether it’s a gondola ride in Venice, a beachfront villa in the Maldives, or stargazing in the desert, romance lingers in every special moment you share.
+        <a href="#" class="learn-more">Learn More</a>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

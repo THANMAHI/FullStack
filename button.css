@@ -1,0 +1,67 @@
+body{
+    display: flex;
+    justify-content:center;
+    align-items:center;
+    height:100svh;
+}
+.demo{
+    position:relative;
+    height:50px;
+    width:100px;
+    border:1px solid black;
+    display: flex;
+    justify-content: center;
+    align-items:center;              
+    background-color: black;
+    z-index:1;
+    color:white;
+    border-top-left-radius:15%;
+    border-top-right-radius:15%;
+    border-bottom-left-radius:15%;
+    border-bottom-right-radius:15%;
+}
+.demo::after{
+    height:40px;
+    width:40px;
+    border-radius:50%;
+    content:"";
+    background-color: rgb(108, 102, 102);
+    position:absolute;
+    transition:transform 2s linear;
+    transform:translateX(50px) translateY(20px);
+    opacity:0.5;
+
+}
+.demo:hover:after{
+    transition:transform 2s linear;
+    transform:translateX(0px) translateY(0px);
+    height:100%;
+    width:100%;
+    animation-name:myanimation;
+    animation-timing-function: linear;
+    animation-duration:5s;
+    animation-iteration-count: infinite;
+}
+@keyframes myanimation{
+    0%{
+
+    }
+    /* 25%{
+        transition:transform 2s linear;
+        transform:translateX(25px) translateY(5px);
+        width:25%;
+        height:25%;
+    } */
+    50%{
+        transition:transform 2s linear;
+        transform:translateX(50px) translateY(15px);
+        width:50%;
+        height:50%;
+    }
+    100%{
+        transition:transform 2s linear;
+        transform:translateX(0px) translateY(0px);
+        width:100%;
+        height:100%;
+    }
+}

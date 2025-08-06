@@ -1,0 +1,20 @@
+.my_div{
+    width:400px;
+    height:400px;
+    border:2px solid red;
+    background-image: url("./bakerybuild4.jpeg");
+    background-repeat:no-repeat;
+    /* background-repeat:repeat;
+       background-repeat:repeat-x;
+       background-repeat:repeat-y; */
+    /* background-size:100% 100%; */
+    background-position:bottom right;
+}
+.div1{
+    width:400px;
+    height:400px;
+    border:3px groove lightcoral;
+    background-image: url("./bakerybuild.jpeg");
+    background-repeat:no-repeat;
+    background-position:center left;
+}

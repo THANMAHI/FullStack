@@ -1,0 +1,250 @@
+.div1{
+    height:300px;
+    width:100%;
+    position:relative;
+}
+.sun{
+    height:150px;
+    width:150px;
+    border:1px solid rgb(232, 81, 81);
+    border-radius:50%;
+    background-color:rgb(232, 81, 81);
+    position:absolute;
+    top:50px;
+    right:200px;
+    box-shadow:0px 0px 190px rgb(232,81,81);
+}
+.leaves{
+    height:100px;
+    width:50%;
+    position:relative;
+}
+.tree{
+    height:300px;
+    width:600px;
+    position:relative;
+}
+
+.leaf1{
+    height:100px;
+    width:100px;
+    border:1px solid green;
+    background-color:green;
+    border-radius:50%;
+    position:absolute;
+    left:40px;
+    bottom:-10px;
+     z-index:1;
+     box-shadow:20px 20px 50px green;
+}
+.leaf2{
+    height:100px;
+    width:100px;
+    border:1px solid green;
+    background-color:green;
+    border-radius:50%;
+    position:absolute;
+    top:-60px;
+    left:80px;
+    box-shadow:20px 20px 50px green;
+}
+.leaf3{
+    height:100px;
+    width:100px;
+    border:1px solid green;
+    background-color:green;
+    border-radius:50%;
+    position:absolute;
+    left:120px;
+    bottom:-10px;
+     z-index:2;
+     box-shadow:20px 20px 50px green;
+}
+.leaf4{
+    height:100px;
+    width:100px;
+    border:1px solid green;
+    background-color:green;
+    border-radius:50%;
+    position:absolute;
+    left:270px;
+    bottom:-10px;
+     z-index:3;
+     box-shadow:20px 20px 50px green;
+}
+.leaf5{
+    height:100px;
+    width:100px;
+    border:1px solid green;
+    background-color:green;
+    border-radius:50%;
+    position:absolute;
+    top:-60px;
+    left:305px;
+    box-shadow:20px 20px 50px green;
+}
+.leaf6{
+    height:100px;
+    width:100px;
+    border:1px solid green;
+    background-color:green;
+    border-radius:50%;
+    position:absolute;
+    left:340px;
+    bottom:-10px;
+     z-index:4;
+     box-shadow:20px 20px 50px green;
+}
+.trunk1{
+    width:50px;
+    height:200px;
+    border:5px solid rgb(79, 38, 38);
+    background-color: brown;
+    border-bottom-left-radius:2px;
+    border-bottom-right-radius:2px;
+    position:absolute;
+    top:-10px;
+    left:100px;
+    bottom:-50px;
+ }
+ .trunk2{
+    width:50px;
+    height:200px;
+    border:5px solid rgb(79, 38, 38);
+    background-color: brown;
+    border-bottom-left-radius:2px;
+    border-bottom-right-radius:2px;
+    position:absolute;
+    top:-10px;
+    left:320px;
+ }
+ .road{
+    height:400px;
+    width:100%;
+    background-color: rgb(62, 61, 61);
+    position:relative;
+    top:-90px;
+ }
+.line1{
+    height:35px;
+    width:350px;
+    border:2px solid white;
+    background-color:white;
+    position:absolute;
+    top:190px;
+    left:100px;
+}
+.line2{
+    height:35px;
+    width:350px;
+    border:2px solid white;
+    background-color:white;
+    position:absolute;
+    top:190px;
+    left:900px;
+}
+.line3{
+    height:35px;
+    width:350px;
+    border:2px solid white;
+    background-color:white;
+    position:absolute;
+    top:190px;
+    left:1800px;
+}
+.car{
+    height:400px;
+    width:900px;
+    position:relative;
+    left:1300px;
+    top:150px;
+}
+.part1{
+    height:185px;
+    width:250px;
+    background-color:rgba(213, 133, 176, 0.651);
+    border:1px solid black;
+    border-bottom-left-radius: 70px;
+    position:absolute;
+    top:-100px;
+}
+.part2{
+    height:185px;
+    width:200px;
+    background-color:rgba(213, 133, 176, 0.651);
+    border:1px solid black;
+    border-bottom-right-radius: 70px;
+    position:absolute;
+    left:200px;
+    top:-100px;
+}
+.part3{
+    height:150px;
+    width:250px;
+    background-color:rgb(82, 125, 128);
+    border:1px solid crimson;
+    position:relative;
+    top:-250px;
+    left:70px;
+    border-top-left-radius: 30px;
+    border-top-right-radius: 30px;
+}
+.part4{
+    height:70px;
+    width:99px;
+    background-color: white;
+    border:1px solid black;
+    position:absolute;
+    top:30px;
+    left:15px;
+}
+.part5{
+    height:70px;
+    width:99px;
+    background-color: white;
+    border:1px solid black;
+    position:absolute;
+    top:30px;
+    right:20px;
+}
+.wheel1{
+    height:100px;
+    width:100px;
+    background-color: rgb(35, 29, 29);
+    border-radius:50%;
+    border:1px solid rgb(35, 29, 29);
+    position:absolute;
+    bottom:-30px;
+    left:50px;
+}
+.wheel2{
+    height:100px;
+    width:100px;
+    background-color: rgb(35, 29, 29);
+    border-radius:50%;
+    border:1px solid rgb(35, 29, 29);
+    position:absolute;
+    bottom:-30px;
+    left:50px;
+}
+.sub-wheel1{
+    height:50px;
+    width:50px;
+    background-color:white;
+    border-radius:50%;
+    border:1px solid white;
+    position:absolute;
+    left:25px;
+    top:25px;
+}
+.sub-wheel2{
+    height:50px;
+    width:50px;
+    background-color:white;
+    border-radius:50%;
+    border:1px solid white;
+    position:absolute;
+    left:25px;
+    top:25px;
+}
+

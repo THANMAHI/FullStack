@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Image Click Details</title>
+  <style>
+    .image-container img {
+      width: 200px;
+      margin: 10px;
+      cursor: pointer;
+      border: 2px solid #ccc;
+      border-radius: 10px;
+    }
+    #details {
+      margin-top: 20px;
+      padding: 10px;
+      border: 1px solid #333;
+      border-radius: 5px;
+      width: 300px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="image-container">
+    <img src="car.jpg" alt="Car" onclick="showDetails('car')">
+    <img src="bike.jpg" alt="Bike" onclick="showDetails('bike')">
+    <img src="plane.jpg" alt="Plane" onclick="showDetails('plane')">
+  </div>
+
+  <div id="details"></div>
+
+  <script>
+    function showDetails(item) {
+      const details = {
+        car: "Car: A four-wheeled vehicle used for transportation.",
+        bike: "Bike: A two-wheeled vehicle powered by pedaling or motor.",
+        plane: "Plane: An aircraft used for flying over long distances."
+      };
+
+      document.getElementById("details").innerText = details[item] || "No details available.";
+    }
+  </script>
+
+</body>
+</html>

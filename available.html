@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <link rel="stylesheet" href="./available.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <title>HustleHub - Find Your Perfect Part-Time Job</title>
+</head>
+<body>
+  <div id="particles-js"></div>
+    <header class="header">
+        <div class="logo">
+            <i class="fa-solid fa-briefcase"></i>
+            HustleHub
+        </div>
+        <nav class="nav-links">
+            <a href="./dashboard.html">Dashboard</a>
+            <a href="./available.html">Available Jobs</a>
+            <a href="./post_jobs.html">Post Job</a>
+        </nav>
+        <div class="user-menu">
+            <div class="notification">
+                <i class="fa-solid fa-bell"></i>
+            </div>
+            <i class="fa-solid fa-user-circle user-icon"></i>
+        </div>
+    </header>
+
+  <div class="container">
+    <div class="filter">
+      <div class="filter-head">
+        <h2><i class="fa-solid fa-filter"></i> Filters</h2>
+      </div>
+      <div class="search-jobs">
+        <p><i class="fa-solid fa-search"></i> Search Jobs</p>
+        <input class="search-company" type="text" placeholder="Job title or company">
+      </div>
+      <div class="categories">
+        <p><i class="fa-solid fa-tags"></i> Job Categories</p>
+        <label><input type="checkbox" name="category" value="Restaurant">Restaurant & Food</label>
+        <label><input type="checkbox" name="category" value="Tutoring">Tutoring</label>
+        <label><input type="checkbox" name="category" value="Freelance">Freelancing</label>
+        <label><input type="checkbox" name="category" value="Delivery">Delivery</label>
+        <div class="clear-all">Clear All</div>
+      </div>
+    </div>
+    
+    <div class="jobs">
+      <!-- Restaurant Jobs -->
+      <div class="job-card" data-category="Restaurant">
+        <div class="job-header">
+          <h2>Part-time Waiter</h2>
+          <div class="job-tags"><span class="job-tag restaurant-tag">Waiter</span></div>
+        </div>
+        <div class="job-loc">
+          <p><i class="fa-solid fa-building"></i> Bella Vista Restaurant</p>
+          <p><i class="fa-solid fa-location-dot"></i> Connaught Place, Delhi</p>
+        </div>
+        <div class="job-description">
+          <p>Looking for friendly and experienced waiters to join our team. Evening shifts available.</p><br>
+          <h4>Requirements:</h4>
+          <ul>
+            <li>Previous restaurant experience</li>
+            <li>Good communication skills</li>
+            <li>Flexible schedule</li>
+          </ul>
+        </div>
+        <div class="job-stats">
+          <div class="stat"><i class="fa-solid fa-rupee-sign"></i><span class="stat-value">₹250-300/hour</span></div>
+          <div class="stat"><i class="fa-regular fa-clock"></i><span>Part-time</span></div>
+          <div class="stat"><i class="fa-solid fa-calendar"></i><span>Posted 2 days ago</span></div>
+        </div>
+        <div class="job-actions">
+          <button class="button-1" onclick="window.location.href='apply_rest.html'">Apply Now</button>
+          <button class="button-2">Save Job</button>
+        </div>
+      </div>
+
+      <div class="job-card" data-category="Restaurant">
+        <div class="job-header">
+          <h2>Line Cook</h2>
+          <div class="job-tags"><span class="job-tag chef-tag">Chef</span></div>
+        </div>
+        <div class="job-loc">
+          <p><i class="fa-solid fa-building"></i> Urban Kitchen</p>
+          <p><i class="fa-solid fa-location-dot"></i> Bandra, Mumbai</p>
+        </div>
+        <div class="job-description">
+          <p>Seeking skilled line cook for busy kitchen. Must be able to work in a fast-paced environment.</p><br>
+          <h4>Requirements:</h4>
+          <ul>
+            <li>Culinary experience</li>
+            <li>Food safety certification</li>
+            <li>Weekend availability</li>
+          </ul>
+        </div>
+        <div class="job-stats">
+          <div class="stat"><i class="fa-solid fa-rupee-sign"></i><span class="stat-value">₹280-320/hour</span></div>
+          <div class="stat"><i class="fa-regular fa-clock"></i><span>Part-time</span></div>
+          <div class="stat"><i class="fa-solid fa-calendar"></i><span>Posted 1 day ago</span></div>
+        </div>
+        <div class="job-actions">
+          <button class="button-1" onclick="window.location.href='apply_rest.html'">Apply Now</button>
+          <button class="button-2">Save Job</button>
+        </div>
+      </div>
+
+      <!-- Tutoring Jobs -->
+      <div class="job-card" data-category="Tutoring">
+        <div class="job-header">
+          <h2>Math Tutor</h2>
+          <div class="job-tags"><span class="job-tag tutor-tag">Teacher</span></div>
+        </div>
+        <div class="job-loc">
+          <p><i class="fa-solid fa-building"></i> EduCenter</p>
+          <p><i class="fa-solid fa-location-dot"></i> Online/Home</p>
+        </div>
+        <div class="job-description">
+          <p>Teach mathematics to high school students with flexible scheduling options.</p><br>
+          <h4>Requirements:</h4>
+          <ul>
+            <li>Strong math background</li>
+            <li>Teaching experience preferred</li>
+            <li>Patience with students</li>
+          </ul>
+        </div>
+        <div class="job-stats">
+          <div class="stat"><i class="fa-solid fa-rupee-sign"></i><span class="stat-value">₹400-600/hour</span></div>
+          <div class="stat"><i class="fa-regular fa-clock"></i><span>Flexible</span></div>
+          <div class="stat"><i class="fa-solid fa-calendar"></i><span>Posted 3 days ago</span></div>
+        </div>
+        <div class="job-actions">
+          <button class="button-1" onclick="window.location.href='apply_tutoring.html'">Apply Now</button>
+          <button class="button-2">Save Job</button>
+        </div>
+      </div>
+
+      <!-- Freelance Jobs -->
+      <div class="job-card" data-category="Freelance">
+        <div class="job-header">
+          <h2>Content Writer</h2>
+          <div class="job-tags"><span class="job-tag freelance-tag">Writer</span></div>
+        </div>
+        <div class="job-loc">
+          <p><i class="fa-solid fa-building"></i> Digital Agency</p>
+          <p><i class="fa-solid fa-location-dot"></i> Sector 18, Noida</p>
+        </div>
+        <div class="job-description">
+          <p>Write engaging blog posts and articles for various clients across different industries.</p><br>
+          <h4>Requirements:</h4>
+          <ul>
+            <li>Excellent writing skills</li>
+            <li>Research abilities</li>
+            <li>Portfolio required</li>
+          </ul>
+        </div>
+        <div class="job-stats">
+          <div class="stat"><i class="fa-solid fa-rupee-sign"></i><span class="stat-value">₹800-1500/article</span></div>
+          <div class="stat"><i class="fa-regular fa-clock"></i><span>Freelance</span></div>
+          <div class="stat"><i class="fa-solid fa-calendar"></i><span>Posted 5 days ago</span></div>
+        </div>
+        <div class="job-actions">
+          <button class="button-1" onclick="window.location.href='apply_lance.html'">Apply Now</button>
+          <button class="button-2">Save Job</button>
+        </div>
+      </div>
+
+      <!-- Delivery Jobs -->
+      <div class="job-card" data-category="Delivery">
+        <div class="job-header">
+          <h2>Food Delivery Partner</h2>
+          <div class="job-tags"><span class="job-tag delivery-tag">Delivery</span></div>
+        </div>
+        <div class="job-loc">
+          <p><i class="fa-solid fa-building"></i> Swiggy</p>
+          <p><i class="fa-solid fa-location-dot"></i> Rajouri Garden, Delhi</p>
+        </div>
+        <div class="job-description">
+          <p>Deliver food orders to customers using your own vehicle with flexible timing.</p><br>
+          <h4>Requirements:</h4>
+          <ul>
+            <li>Valid driver's license</li>
+            <li>Own vehicle</li>
+            <li>Smartphone</li>
+          </ul>
+        </div>
+        <div class="job-stats">
+          <div class="stat"><i class="fa-solid fa-rupee-sign"></i><span class="stat-value">₹200-300/hour + tips</span></div>
+          <div class="stat"><i class="fa-regular fa-clock"></i><span>Flexible</span></div>
+          <div class="stat"><i class="fa-solid fa-calendar"></i><span>Posted 2 days ago</span></div>
+        </div>
+        <div class="job-actions">
+          <button class="button-1" onclick="window.location.href='apply_driver.html'">Apply Now</button>
+          <button class="button-2">Save Job</button>
+        </div>
+      </div>
+      <!-- Restaurant Jobs -->
+<div class="job-card" data-category="Restaurant" data-location="Delhi" data-salary="2000-5000">
+    <div class="job-header">
+        <h2>Barista</h2>
+        <div class="job-tags">
+            <span class="job-tag restaurant-tag">Barista</span>
+        </div>
+    </div>
+    <div class="job-loc">
+        <p><i class="fa-solid fa-building"></i> Brew & Co.</p>
+        <p><i class="fa-solid fa-location-dot"></i> Saket, Delhi</p>
+    </div>
+    <div class="job-description">
+        <p>Serve quality coffee and interact with customers in a friendly environment.</p><br>
+        <h4>Requirements:</h4>
+        <ul>
+            <li>Experience with espresso machines</li>
+            <li>Good communication skills</li>
+        </ul>
+    </div>
+    <div class="job-stats">
+        <div class="stat"><i class="fa-solid fa-rupee-sign"></i>₹300/hour</div>
+        <div class="stat"><i class="fa-regular fa-clock"></i>Part-time</div>
+        <div class="stat"><i class="fa-solid fa-calendar"></i>Posted today</div>
+    </div>
+    <div class="job-actions">
+        <button class="button-1">Apply Now</button>
+        <button class="button-2">Save Job</button>
+    </div>
+</div>
+
+<!-- Tutoring Jobs -->
+<div class="job-card" data-category="Tutoring" data-location="Bangalore" data-salary="10000-20000">
+    <div class="job-header">
+        <h2>English Tutor</h2>
+        <div class="job-tags">
+            <span class="job-tag tutor-tag">English</span>
+        </div>
+    </div>
+    <div class="job-loc">
+        <p><i class="fa-solid fa-building"></i> Smart Learn Academy</p>
+        <p><i class="fa-solid fa-location-dot"></i> Indiranagar, Bangalore</p>
+    </div>
+    <div class="job-description">
+        <p>Provide English grammar and communication training to school students.</p><br>
+        <h4>Requirements:</h4>
+        <ul>
+            <li>BA in English or related field</li>
+            <li>Fluency in spoken English</li>
+        </ul>
+    </div>
+    <div class="job-stats">
+        <div class="stat"><i class="fa-solid fa-rupee-sign"></i>₹500/hour</div>
+        <div class="stat"><i class="fa-regular fa-clock"></i>Flexible</div>
+        <div class="stat"><i class="fa-solid fa-calendar"></i>Posted 2 days ago</div>
+    </div>
+    <div class="job-actions">
+        <button class="button-1">Apply Now</button>
+        <button class="button-2">Save Job</button>
+    </div>
+</div>
+
+<!-- Freelance Jobs -->
+<div class="job-card" data-category="Freelance" data-location="Remote" data-salary="20000+">
+    <div class="job-header">
+        <h2>Graphic Designer</h2>
+        <div class="job-tags">
+            <span class="job-tag freelance-tag">Design</span>
+        </div>
+    </div>
+    <div class="job-loc">
+        <p><i class="fa-solid fa-building"></i> PixelWorks Studio</p>
+        <p><i class="fa-solid fa-location-dot"></i> Remote</p>
+    </div>
+    <div class="job-description">
+        <p>Create marketing graphics and social media designs for global clients.</p><br>
+        <h4>Requirements:</h4>
+        <ul>
+            <li>Strong portfolio in Adobe/Canva</li>
+            <li>Good eye for design</li>
+        </ul>
+    </div>
+    <div class="job-stats">
+        <div class="stat"><i class="fa-solid fa-rupee-sign"></i>₹20000/month</div>
+        <div class="stat"><i class="fa-regular fa-clock"></i>Freelance</div>
+        <div class="stat"><i class="fa-solid fa-calendar"></i>Posted 4 days ago</div>
+    </div>
+    <div class="job-actions">
+        <button class="button-1">Apply Now</button>
+        <button class="button-2">Save Job</button>
+    </div>
+</div>
+
+<!-- Delivery Jobs -->
+<div class="job-card" data-category="Delivery" data-location="Hyderabad" data-salary="5000-10000">
+    <div class="job-header">
+        <h2>Grocery Delivery Agent</h2>
+        <div class="job-tags">
+            <span class="job-tag delivery-tag">Delivery</span>
+        </div>
+    </div>
+    <div class="job-loc">
+        <p><i class="fa-solid fa-building"></i> BigBasket</p>
+        <p><i class="fa-solid fa-location-dot"></i> Jubilee Hills, Hyderabad</p>
+    </div>
+    <div class="job-description">
+        <p>Deliver grocery items to local customers with quick turnarounds.</p><br>
+        <h4>Requirements:</h4>
+        <ul>
+            <li>Bike and driving license</li>
+            <li>Android phone with app access</li>
+        </ul>
+    </div>
+    <div class="job-stats">
+        <div class="stat"><i class="fa-solid fa-rupee-sign"></i>₹250/hour</div>
+        <div class="stat"><i class="fa-regular fa-clock"></i>Part-time</div>
+        <div class="stat"><i class="fa-solid fa-calendar"></i>Posted today</div>
+    </div>
+    <div class="job-actions">
+        <button class="button-1">Apply Now</button>
+        <button class="button-2">Save Job</button>
+    </div>
+</div>
+
+    </div>
+  </div>
+  <footer class="footer">
+		  <div class="footer-container">
+		    <!-- Logo and About -->
+		    <div class="footer-about">
+		      <h2 class="footer-logo">HustleHub</h2>
+		      <p>Connecting talent with part-time opportunities. Your trusted platform for flexible work.</p>
+		    </div>
+
+		    <!-- Quick Links -->
+		    <div class="footer-links">
+		      <h3>Quick Links</h3>
+		      <ul>
+		        <li><a href="#">Home</a></li>
+		        <li><a href="#">Find Jobs</a></li>
+		        <li><a href="#">Post a Job</a></li>
+		        <li><a href="#">About Us</a></li>
+		        <li><a href="#">Contact</a></li>
+		      </ul>
+		    </div>
+
+		    <!-- Support -->
+		    <div class="footer-support">
+		      <h3>Support</h3>
+		      <ul>
+		        <li><a href="#">Help Center</a></li>
+		        <li><a href="#">FAQs</a></li>
+		        <li><a href="#">Terms & Conditions</a></li>
+		        <li><a href="#">Privacy Policy</a></li>
+		      </ul>
+		    </div>
+
+		    <!-- Social Media -->
+		    <div class="footer-social">
+		      <h3>Follow Us</h3>
+		      <div class="social-icons">
+		        <a href="#"><img src="https://cdn-icons-png.flaticon.com/512/733/733547.png" alt="Facebook"></a>
+		        <a href="#"><img src="https://cdn-icons-png.flaticon.com/512/733/733579.png" alt="Twitter"></a>
+		        <a href="#"><img src="https://cdn-icons-png.flaticon.com/512/733/733558.png" alt="Instagram"></a>
+		        <a href="#"><img src="https://cdn-icons-png.flaticon.com/512/174/174857.png" alt="LinkedIn"></a>
+		      </div>
+		    </div>
+		  </div>
+
+		  <!-- Bottom Copyright -->
+		  <div class="footer-bottom">
+		    <p>© 2025 HustleHub. All rights reserved.</p>
+		  </div>
+	</footer>
+  <!-- Script for Filters -->
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      const categoryCheckboxes = document.querySelectorAll("input[name='category']");
+      const jobCards = document.querySelectorAll(".job-card");
+      const clearAll = document.querySelector(".clear-all");
+
+      function filterJobs() {
+        const selectedCategories = Array.from(categoryCheckboxes)
+          .filter(cb => cb.checked)
+          .map(cb => cb.value);
+
+        jobCards.forEach(card => {
+          const category = card.getAttribute("data-category");
+          if (selectedCategories.length === 0 || selectedCategories.includes(category)) {
+            card.style.display = "block";
+          } else {
+            card.style.display = "none";
+          }
+        });
+      }
+
+      categoryCheckboxes.forEach(cb => cb.addEventListener("change", filterJobs));
+      clearAll.addEventListener("click", () => {
+        categoryCheckboxes.forEach(cb => cb.checked = false);
+        filterJobs();
+      });
+
+      filterJobs(); // initial call
+    });
+    document.addEventListener("DOMContentLoaded", function () {
+        const categoryCheckboxes = document.querySelectorAll("input[name='category']");
+        const jobCards = document.querySelectorAll(".job-card");
+        const clearAll = document.querySelector(".clear-all");
+        const searchInput = document.querySelector(".search-company");
+
+        function filterJobs() {
+            const selectedCategories = Array.from(categoryCheckboxes)
+            .filter(cb => cb.checked)
+            .map(cb => cb.value);
+            const searchQuery = searchInput.value.trim().toLowerCase();
+
+            jobCards.forEach(card => {
+            const category = card.getAttribute("data-category");
+            const jobTitle = card.querySelector(".job-header h2").textContent.toLowerCase();
+            const company = card.querySelector(".job-loc p:first-child").textContent.toLowerCase();
+
+            // Check if the card matches the category filter (if any categories are selected)
+            const matchesCategory = selectedCategories.length === 0 || selectedCategories.includes(category);
+
+            // Check if the card matches the search query (if there's a query)
+            const matchesSearch = searchQuery === "" || 
+                                jobTitle.includes(searchQuery) || 
+                                company.includes(searchQuery);
+
+            // Show card only if it matches both category and search criteria
+            card.style.display = matchesCategory && matchesSearch ? "block" : "none";
+            });
+        }
+
+        // Event listeners for category checkboxes
+        categoryCheckboxes.forEach(cb => cb.addEventListener("change", filterJobs));
+
+        // Event listener for search input
+        searchInput.addEventListener("input", filterJobs);
+
+        // Event listener for clear all
+        clearAll.addEventListener("click", () => {
+            categoryCheckboxes.forEach(cb => cb.checked = false);
+            searchInput.value = ""; // Clear search input
+            filterJobs();
+        });
+
+        filterJobs(); // Initial call
+        });
+  </script>
+
+  	
+   <!-- interactive design script -->
+   <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+    <script>
+			particlesJS('particles-js', {
+			"particles": {
+				"number": {
+					"value": 80,
+					"density": {
+						"enable": true,
+						"value_area": 800
+					}
+				},
+				"color": {
+					"value": ["#3a9080", "#f5f5f5", "#201d3a", "#0d0b1a"] // Changed #4cb69f to #3a9080
+				},
+				"shape": {
+					"type": "circle",
+					"stroke": {
+						"width": 0,
+						"color": "#000000"
+					},
+					"polygon": {
+						"nb_sides": 5
+					},
+					"image": {
+						"src": "img/github.svg",
+						"width": 100,
+						"height": 100
+					}
+				},
+				"opacity": {
+					"value": 0.5,
+					"random": true,
+					"anim": {
+						"enable": true,
+						"speed": 0.8,
+						"opacity_min": 0.2,
+						"sync": false
+					}
+				},
+				"size": {
+					"value": 3,
+					"random": true,
+					"anim": {
+						"enable": true,
+						"speed": 40,
+						"size_min": 0.1,
+						"sync": false
+					}
+				},
+				"line_linked": {
+					"enable": true,
+					"distance": 150,
+					"color": "#3a9080", // Changed #4cb69f to #3a9080
+					"opacity": 0.4,
+					"width": 1
+				},
+				"move": {
+					"enable": true,
+					"speed": 3,
+					"direction": "none",
+					"random": true,
+					"straight": false,
+					"out_mode": "out",
+					"bounce": false,
+					"attract": {
+						"enable": false,
+						"rotateX": 600,
+						"rotateY": 1200
+					}
+				}
+			},
+			"interactivity": {
+				"detect_on": "canvas",
+				"events": {
+					"onhover": {
+						"enable": true,
+						"mode": "grab"
+					},
+					"onclick": {
+						"enable": true,
+						"mode": "push"
+					},
+					"resize": true
+				},
+				"modes": {
+					"grab": {
+						"distance": 140,
+						"line_linked": {
+							"opacity": 1
+						}
+					},
+					"push": {
+						"particles_nb": 4
+					}
+				}
+			},
+			"retina_detect": true
+		});
+	</script>
+</body>
+</html>

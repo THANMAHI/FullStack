@@ -1,0 +1,25 @@
+<html>
+    <head>
+        <title>DOM</title>
+    </head>
+    <body>
+        <p>This is paragraph - 1</p>
+        <p>This is paragraph - 2</p>
+        <div class="demo">This is a division</div>
+        <span class="demo">This is a span </span>
+        <div id="demo-id">This is a id </div>
+        <script>
+            console.log(document.getElementsByTagName("p"));
+            console.log(document.getElementsByClassName("demo"));
+            console.log(document.getElementById("demo-id"));
+
+            console.log(document.querySelector("p"));
+            console.log(document.querySelectorAll("p"));
+            
+
+            console.log(document.getElementsByClassName("demo")[0].innerText);
+
+            document.getElementById("demo-id").innerText = "Rey Browniee";
+        </script>
+    </body>
+</html>

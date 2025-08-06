@@ -1,0 +1,52 @@
+body{
+    height:100svh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color:black;
+}
+.grandparent{
+    perspective: 200px;
+}
+.parent{
+    position:relative;
+    height:1000px;
+    width:800px;
+    transition: transform 1s linear;
+    transform-style:preserve-3d;
+}
+.parent:hover{
+    transform:rotateY(180deg);
+}
+.front{
+    position:absolute;
+    height:1000px;
+    width:800px;
+    background-color:beige;
+    display:flex;
+    align-items:center;
+    flex-direction:column;
+    backface-visibility: hidden;
+}
+i{
+    font-size:60px;
+    font-family: "WindSong", cursive;
+    font-weight:400;
+    font-style:normal;
+}
+b{
+    font-size:40px;
+     font-family: "DynaPuff", system-ui;
+}
+.back{
+    position:absolute;
+    height:1000px;
+    width:800px;
+    background-color:burlywood;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+    transform:rotateY(180deg);
+    backface-visibility: hidden;
+}

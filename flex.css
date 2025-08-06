@@ -1,0 +1,41 @@
+.main_div{
+	width: 1500px;
+	height: 1500px;
+	border: 2px solid black;
+	background-color: royalblue;
+	display: flex;
+}
+
+.p1{
+	width: 380px;
+	height: 360px;
+	border: 2px solid black;
+	position: relative;
+	top: 100px;
+	border-radius: 10%;
+
+}
+.p1 p{
+	font-size: 20px;
+	text-align: left;
+	position: relative;
+	left: 80px;
+	bottom: 50px;
+}
+
+img{
+	width: 150px;
+	height: 150px;
+	border-radius: 50%;
+	margin: 0 auto;
+	text-align: center;
+	position: relative;
+	left: 110px;
+	bottom: 70px;
+}
+i{
+	font-size: 40px;
+	position: relative;
+	bottom: 40px;
+	left: 80px;
+}

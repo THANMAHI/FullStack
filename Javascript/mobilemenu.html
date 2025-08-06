@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" href="./mobilemenu.css">
+</head>
+<body>
+    <div class="menu" onclick="openMenu()">&#9776;</div>
+    <!-- <button onclick="openMenu()">Open Menu</button> -->
+
+    <div class="container">
+        <button onclick="closeMenu()">close</button>
+        <div>Home</div>
+        <div>About</div>
+        <div>Services</div>
+        <div>Contact</div>
+        <div>Information</div>
+    </div>
+
+    <script>
+        function openMenu() {
+            document.getElementsByClassName("container")[0].style.left = "0px";
+        }
+
+        function closeMenu() {
+            document.getElementsByClassName("container")[0].style.left = "-250px";
+        }
+    </script>
+</body>
+</html>

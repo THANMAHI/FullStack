@@ -1,0 +1,103 @@
+.card{
+    height:280px;
+    width:400px;
+    background-color:black;
+    position:relative;
+    border-top-left-radius: 30px;
+    border-top-right-radius: 30px;
+    border-bottom-left-radius: 30px;
+    border-bottom-right-radius: 30px;
+
+    
+}
+.firstrow{
+    height:10px;
+    width:5px;
+    color:white;
+    position:absolute;
+    top:10px;
+    left:30px;
+    font-size:20px;
+    text-decoration-thickness:10px;
+}
+.img{
+    height:5px;
+    width:5px;
+    position:absolute;
+    left:40px;
+    top:90px;
+    border-top-left-radius: 3px;
+    border-top-right-radius: 3px;
+    border-bottom-left-radius: 3px;
+    border-bottom-right-radius: 3px;
+}
+.debit{
+    height:10px;
+    width:5px;
+    color:white;
+    position:absolute;
+    top:10px;
+    left:290px;
+}
+.number{
+    height:350px;
+    width:190px;
+    position:absolute;
+    padding:0;
+    top:60px;
+    left:-15px;
+    padding:-5px;
+    color:white;
+    font-size:20px;
+}
+.issued{
+    height:100px;
+    width:100px;
+    padding:0;
+    font-size:15px;
+    position:absolute;
+    top:110px;
+    left:-10px;
+    color:white;
+}
+.holder{
+    height:100px;
+    width:200px;
+    padding:0;
+    font-size: 15px;
+    position:absolute;
+    top:150px;
+    left:-10px;
+    color:white;
+}
+.lastrow{
+    height:100px;
+    width:100px;
+    position:relative;
+}
+.logo1{
+    height:60px;
+    width:60px;
+    border-radius:50%;
+    border:1px solid #EB001B;
+    background-color:#EB001B;
+    position:absolute;
+    bottom:-140px;
+    right:-230px;
+}
+.logo2{
+    height:60px;
+    width:60px;
+    border-radius:50%;
+    border:1px solid #F79E1B;
+    background-color:#F79E1B;
+    position:absolute;
+    bottom:-140px;
+    right:-270px;
+}
+.icon{
+    height:100px;
+    width:100px;
+    position:absolute;
+    left:300px;
+}

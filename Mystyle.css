@@ -1,0 +1,72 @@
+/* .first{
+    font-size: 12px;
+}
+.second{
+    font-size: 12pt;
+} */
+ /* .parent{
+    width:500px;
+ }
+.child{
+    width:100%;
+} */
+ /* .heading{
+    /* border-width:2px;
+    border-style:dashed;
+    border-color:red; */
+    /* border:2px dashed pink; */
+    /* border-top:1px;
+    border-top-color:red;
+    border-top-style:solid;
+
+    border-right:3px;
+    border-right-color:green;
+    border-right-style:dotted;
+
+    border-bottom:5px;
+    border-bottom-color:blue;
+    border-bottom-style:groove;
+
+    border-left:7px;
+    border-left-color:pink;
+    border-left-style:dashed; */
+ /* } */
+ /* .heading2{
+    width:100px;
+    height:100px;
+    border:3x solid brown; */
+    /* border-top-left-radius:30px;
+    border-top-right-radius:10px;
+    border-bottom-left-radius:50px;
+    border-bottom-right-radius:70px; */
+ /* } */ 
+/* .parent{
+    width:500px;
+    height:500px;
+    border:5px solid red;
+}
+.child{
+    width:90%;
+    border:5px solid green;
+} */
+/* .demo{
+    width:100%;
+    height:100svh;
+    border:5px solid red;
+} */
+.parent{
+    width:500px;
+    height:500px;
+    border:5px solid red;
+}
+.child{
+    width:calc(100%-10px);
+    height:50px;
+    border:3px solid black;
+}
+/* .secondimage{
+    width:300pt;
+}
+.thirdimage{
+    width:400pt;
+} */
